@@ -186,4 +186,3 @@ Feature: Display group members according to the activity settings
     And "Group 2" "heading" should not exist
     And "Group 3" "heading" should not exist
     And "Group 4" "heading" should not exist
-
