@@ -1,6 +1,12 @@
 CHANGELOG
 =========
 
+Changes in v5.3-r1
+----------------------------------
+
+- support for Moodle 5.3
+- improved Behat testing coverage
+
 Changes in v5.2-r1
 ----------------------------------
 
